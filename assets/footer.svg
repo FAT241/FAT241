@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16161e" />
+      <stop offset="50%" stop-color="#1a1b26" />
+      <stop offset="100%" stop-color="#16161e" />
+    </linearGradient>
+    <linearGradient id="footer-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="footer-clip">
+      <rect width="1200" height="100" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footer-clip)">
+    <rect width="1200" height="100" fill="url(#footer-bg)" />
+    <rect x="0" y="0" width="1200" height="2" fill="url(#footer-line)" />
+    <text x="600" y="45" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="16" font-weight="600" fill="#c0caf5">
+      Thanks for visiting! Let's build something impactful together.
+    </text>
+    <text x="600" y="72" text-anchor="middle" font-family="'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Segoe UI', sans-serif" font-size="13" fill="#7dcfff">
+      ご覧いただきありがとうございます！これからもよろしくお願いします。
+    </text>
+    <rect x="0.75" y="0.75" width="1198.5" height="98.5" rx="13.5" fill="none" stroke="#292e42" stroke-width="1.5" />
+  </g>
+</svg>

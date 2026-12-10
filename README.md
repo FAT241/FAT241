@@ -10,12 +10,8 @@
   </a>
 
   <p>
-    <a href="https://github.com/FAT241">
-      <img src="https://img.shields.io/badge/GitHub-FAT241-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub" />
-    </a>
-    <a href="mailto:lenhuanphat1711@gmail.com">
-      <img src="https://img.shields.io/badge/Email-lenhuanphat1711%40gmail.com-1a1b26?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" />
-    </a>
+    <a href="https://github.com/FAT241"><img src="https://img.shields.io/badge/GitHub-FAT241-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub" /></a>
+    <a href="mailto:lenhuanphat1711@gmail.com"><img src="https://img.shields.io/badge/Email-lenhuanphat1711%40gmail.com-1a1b26?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" /></a>
     <img src="https://komarev.com/ghpvc/?username=FAT241&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
@@ -25,8 +21,8 @@
 ## 👨‍💻 About Me
 
 <table>
-  <tr>
-    <td width="55%" valign="top">
+<tr>
+<td width="55%" valign="top">
 
 🎓 **Education:** B.S. in Computer Science @ **Vietnam-Korea University of Information and Communication Technology (VKU)** — *Bilingual VN–JP Track, Class of 2029*
 
@@ -41,8 +37,8 @@
 
 🎯 **Career Goal:** Become a **Bilingual Software Engineer** building reliable, scalable systems in **Japan**.
 
-    </td>
-    <td width="45%" valign="top">
+</td>
+<td width="45%" valign="top">
 
 ```yaml
 developer:
@@ -64,8 +60,8 @@ currently:
 motto: "Write clean specs, ship reliable code."
 ```
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ---
@@ -141,16 +137,16 @@ motto: "Write clean specs, ship reliable code."
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=FAT241&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="FAT241's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FAT241&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="FAT241's Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FAT241&theme=tokyonight" alt="FAT241 Profile Details" width="96%" />
+</div>
+
+<div align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FAT241&theme=tokyonight" alt="FAT241 Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FAT241&theme=tokyonight" alt="FAT241 Top Languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=FAT241&theme=tokyonight&hide_border=true&background=1a1b26&ring=7aa2f7&fire=f7768e&currStreakLabel=7dcfff" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FAT241&theme=tokyo-night&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=7dcfff&area=true&hide_border=true" alt="Activity Graph" width="96%" />
 </div>
 
 ---

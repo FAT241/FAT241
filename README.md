@@ -33,7 +33,7 @@
 🌏 **Languages:**
 - 🇻🇳 **Vietnamese** — Native
 - 🇯🇵 **Japanese** — JLPT N4 *(actively advancing)*
-- 🇬🇧 **English** — IELTS 6.5 Level
+- 🇬🇧 **English** — Professional Working, **CEFR B2** *(IELTS 6.5 Level)*
 
 🎯 **Career Goal:** Become a **Bilingual Software Engineer** building reliable, scalable systems in **Japan**.
 

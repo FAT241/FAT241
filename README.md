@@ -13,12 +13,8 @@
     <a href="https://github.com/FAT241">
       <img src="https://img.shields.io/badge/GitHub-FAT241-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub" />
     </a>
-    <!-- Thay link LinkedIn / Email / Portfolio của bạn vào bên dưới -->
-    <a href="mailto:your-email@example.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-1a1b26?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" />
-    </a>
-    <a href="https://www.linkedin.com/in/your-linkedin/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7dcfff" alt="LinkedIn" />
+    <a href="mailto:lenhuanphat1711@gmail.com">
+      <img src="https://img.shields.io/badge/Email-lenhuanphat1711%40gmail.com-1a1b26?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" />
     </a>
     <img src="https://komarev.com/ghpvc/?username=FAT241&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
   </p>
@@ -105,13 +101,13 @@ motto: "Write clean specs, ship reliable code."
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🥇 MVP — Charity Web Platform</h3>
+      <h3>🥇 <a href="https://github.com/FAT241/BestWebDesign">MVP — Charity Web Platform</a></h3>
       <p><strong>1st Place — VKU Best Web Design 2025</strong></p>
       <p>Led a team to design and develop a charity web platform supporting underprivileged highland children with transparent campaigns and donation tracking.</p>
       <p><code>Web Design</code> <code>Full-Stack</code> <code>Team Lead</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📱 NihongoApp</h3>
+      <h3>📱 <a href="https://github.com/FAT241/NihongoApp">NihongoApp</a></h3>
       <p><strong>Native Android Japanese Learning App</strong></p>
       <p>Built an offline-first Japanese learning application featuring modern declarative UI, local persistence, and cloud sync.</p>
       <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Room DB</code> <code>Firestore</code></p>
